@@ -1,0 +1,6 @@
+{
+  "name": "Verse Web3 Academy",
+  "description": "Beginner-friendly guide to Blockchain, Crypto, NFTs, DeFi, DAOs, and Web3 Security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
